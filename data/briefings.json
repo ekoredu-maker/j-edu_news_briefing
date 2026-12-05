@@ -1,4 +1,195 @@
 {
-  "updated_at": null,
-  "records": []
+  "updated_at": "2026-12-06 KST",
+  "records": [
+    {
+      "day": "2026-12-06",
+      "published": "2026-11-11",
+      "org": "충북교육청",
+      "topic": "예산",
+      "type": "새 소식",
+      "title": "2027년 충북교육비특별회계 예산안 제출",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?mi=10301&nttSn=1582150",
+      "facts": "2027년 예산안은 3조 7,719억 원으로 전년 본예산보다 1,564억 원 증가한 규모로 제출됐다.",
+      "analysis": "제출안과 의회 조정안, 최종 확정액을 구분해야 한다.",
+      "local": "지역 사업별 확정 예산 및 교부계획 확인.",
+      "project": "충북교육청 2027 예산",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "예산"
+      ],
+      "source": "충북교육청"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-11-27",
+      "org": "충북교육청",
+      "topic": "조직개편",
+      "type": "변경",
+      "title": "2027년 3월 조직개편 추진 및 입법예고",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?mi=10301&nttSn=1583049",
+      "facts": "교육지원청의 현장 지원 기능 확대와 학교 환경위생 업무 이관 등을 추진한다. 조례 입법예고는 11월 27일~12월 17일이며 2027년 3월 1일 시행을 목표로 한다.",
+      "analysis": "현재 추진안이며 확정된 조직 및 정원으로 볼 수 없다.",
+      "local": "학교지원 업무 이관 범위와 인력 배치 후속 자료 확인.",
+      "project": "충북교육청 조직개편",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "조직개편"
+      ],
+      "source": "충북교육청"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-11-30",
+      "org": "교육부",
+      "topic": "돌봄",
+      "type": "변경",
+      "title": "정부24 초등돌봄 신청 통합 안내",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107913&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W",
+      "facts": "교육부는 정부24를 통한 초등돌봄 신청 안내를 발표했다.",
+      "analysis": "신청 간소화가 학교 접수·배정 부담 감소로 이어지는지는 운영 방식 확인이 필요하다.",
+      "local": "학교별 안내 및 접수 절차 확인.",
+      "project": "초등돌봄 신청",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "돌봄"
+      ],
+      "source": "교육부"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-02",
+      "org": "충북교육청",
+      "topic": "업무경감",
+      "type": "새 소식",
+      "title": "학교업무 경감 정책포럼 개최",
+      "url": "https://www.cbe.go.kr/news/na/ntt/selectNttInfo.do?mi=10301&nttSn=1583458",
+      "facts": "12월 2일 교직원과 교육관계자 약 100명이 참여한 정책포럼을 열어 학교 지원과 업무경감 방안을 논의했다.",
+      "analysis": "2027년 학교지원 강화 정책과 조직개편의 연계가 중요하다. 세부 이관 업무는 별도 확인이 필요하다.",
+      "local": "공통업무 이관 및 반복 행정업무 개선 후보 검토.",
+      "project": "충북 학교지원 강화",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "업무경감"
+      ],
+      "source": "충북교육청"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-02",
+      "org": "교육부",
+      "topic": "농어촌교육",
+      "type": "새 소식",
+      "title": "농어촌유학 활성화 공동 포럼 안내",
+      "url": "https://moe.go.kr/boardCnts/list.do?boardID=294&m=020402&page=1&prntBoardID=0&prntBoardSeq=0&prntLev=0&s=moe&searchType=S&type=default",
+      "facts": "교육부와 농림축산식품부는 12월 3일 개최하는 농어촌유학 활성화 포럼을 12월 2일 안내했다.",
+      "analysis": "농어촌학교와 지역사회 연계에 참고할 수 있으나 특정 지역 사업 지원 확정은 아니다.",
+      "local": "소규모학교 공동교육과정 및 학생 유입 방안 검토.",
+      "project": "농어촌유학",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "농어촌교육"
+      ],
+      "source": "교육부"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-03",
+      "org": "교육부",
+      "topic": "예산",
+      "type": "변경",
+      "title": "2027년 교육부 예산 119조 2,288억 원 확정",
+      "url": "https://www.etnews.com/20261203000084",
+      "facts": "12월 2일 국회 본회의 의결을 거쳐 교육부 소관 예산 및 기금운용계획이 119조 2,288억 원으로 확정됐다고 3일 발표했다.",
+      "analysis": "AI·첨단 인재양성과 지역 교육 지원 등 세부 사업을 검토할 필요가 있다.",
+      "local": "충북교육청 및 지역별 사업 배분과 공모 계획 확인.",
+      "project": "교육부 2027 예산",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "예산"
+      ],
+      "source": "교육부"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-03",
+      "org": "충북도의회 교육위원회",
+      "topic": "예산",
+      "type": "변경",
+      "title": "충북교육청 예산안 14건 41억 9,727만 원 삭감 의결",
+      "url": "https://www.council.chungbuk.kr/kr/pressBBSview.do?uid=130195",
+      "facts": "교육위원회가 11월 30일~12월 3일 예산안을 심사해 다채움 운영관리 등 14건 약 41억 9,727만 원을 삭감했다.",
+      "analysis": "상임위 조정 결과로 최종 본회의 확정액과 구분해야 한다.",
+      "local": "예결특위 및 본회의 결과, 관련 사업비 확정 확인.",
+      "project": "충북교육청 2027 예산",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "예산"
+      ],
+      "source": "충북도의회 교육위원회"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-03",
+      "org": "충북도의회 교육위원회",
+      "topic": "AI교육",
+      "type": "변경",
+      "title": "다채움 관련 예산 조정 보도",
+      "url": "https://www.yna.co.kr/view/AKR20261203187900064",
+      "facts": "연합뉴스는 충북도의회 교육위원회가 다채움 관련 운영·학습서비스·AI 보급 등의 예산을 조정했다고 보도했다.",
+      "analysis": "사업 효과와 이용 실적에 관한 심의 쟁점이며 최종 사업 폐지로 해석할 수 없다.",
+      "local": "최종 예산 및 학교별 플랫폼 지원 변경 확인.",
+      "project": "다채움",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "AI교육"
+      ],
+      "source": "충북도의회 교육위원회"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-03",
+      "org": "충북교육청",
+      "topic": "업무경감",
+      "type": "새 소식",
+      "title": "교육감 월례조회: 조직개편과 학교 업무지원 강화",
+      "url": "https://www.yna.co.kr/view/AKR20261203133400064?section=society%2Fall",
+      "facts": "교육감은 12월 3일 월례조회에서 학교 업무지원 강화와 지역 교육자원 활용 확대를 강조했다.",
+      "analysis": "학교지원 중심의 역할 조정이 정책 방향이나 세부 업무분장은 아직 확인되지 않았다.",
+      "local": "학교지원센터 통합 업무와 기관별 역할 변경 확인.",
+      "project": "충북 학교지원 강화",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "업무경감"
+      ],
+      "source": "충북교육청"
+    },
+    {
+      "day": "2026-12-06",
+      "published": "2026-12-04",
+      "org": "교육부",
+      "topic": "AI교육",
+      "type": "새 소식",
+      "title": "교육부·과기정통부 인공지능 인재양성 공동 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseList.do?pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "facts": "교육부는 12월 4일 학교에서 대학까지 인공지능 인재양성을 지원하는 부처 공동 발표를 공개했다.",
+      "analysis": "구체적인 사업 대상과 적용 일정은 세부 원문 및 후속 지침 확인이 필요하다.",
+      "local": "AI 교육과 교원 역량 강화 관련 후속 사업 확인.",
+      "project": "AI 인재양성",
+      "priority": "높음",
+      "effective": "",
+      "tags": [
+        "AI교육"
+      ],
+      "source": "교육부"
+    }
+  ]
 }
