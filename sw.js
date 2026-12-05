@@ -1,5 +1,5 @@
 "use strict";
-const CACHE="j-edu-brief-v2";
+const CACHE="j-edu-brief-v5";
 const ROOT=new URL("./",self.location.href);
 const urls=["./","./index.html","./styles.css","./app.js","./pwa.js","./manifest.webmanifest","./icons/icon-192.svg","./icons/icon-512.svg","./data/briefings.json"].map(p=>new URL(p,ROOT).href);
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls.map(url=>new Request(url,{cache:"reload"})))).then(()=>self.skipWaiting())));
