@@ -3,7 +3,7 @@
   "name": "제천 교육정책 브리핑",
   "short_name": "교육 브리핑",
   "lang": "ko",
-  "description": "교육부·전국·충북 교육정책 직원 열람용",
+  "description": "교육정책 및 제천 지역교육지원청·관내 학교 소식",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
